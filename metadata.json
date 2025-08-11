@@ -1,0 +1,6 @@
+{
+  "name": "AppSheet Admin Console",
+  "description": "An admin dashboard to track an organization's use of AppSheet.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
